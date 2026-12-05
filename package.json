@@ -1,6 +1,6 @@
 {
   "name": "@mulmocast/slide",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Convert presentations (Keynote, PowerPoint, PDF, Marp) and videos to MulmoScript format",
   "homepage": "https://github.com/receptron/MulmoCast-Slides#readme",
   "bugs": {
