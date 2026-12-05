@@ -75,7 +75,7 @@
     "dotenv": "^18.0.10",
     "franc": "^6.2.0",
     "mulmocast": "2.25.0",
-    "mulmocast-viewer": "^0.2.4",
+    "mulmocast-viewer": "^1.0.1",
     "node-pptx-parser": "^1.0.2",
     "openai": "^7.63.0",
     "pdf-parse": "^2.4.5",
