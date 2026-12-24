@@ -3,6 +3,7 @@
 import * as fs from "fs";
 import * as path from "path";
 import { execSync } from "child_process";
+import { createRequire } from "module";
 import { mulmoScriptSchema, type MulmoBeat } from "mulmocast";
 import type { z } from "zod";
 
@@ -91,9 +92,10 @@ function renderSlidesToImages(
 ): number {
   const imagesFolder = path.join(outputFolder, "images");
 
-  // Build Marp CLI command with optional theme and allow-local-files
+  // npx is avoided: on Windows, npm 11.21 quotes the command, and the .cmd files of Yarn 1 then resolve to the wrong folder.
+  const marpCli = createRequire(import.meta.url).resolve("@marp-team/marp-cli/marp-cli.js");
   const marpCommand = [
-    `npx @marp-team/marp-cli "${markdownPath}" -o "${imagesFolder}/slide.png" --images png`,
+    `"${process.execPath}" "${marpCli}" "${markdownPath}" -o "${imagesFolder}/slide.png" --images png`,
     themePath ? `--theme "${themePath}"` : "",
     allowLocalFiles ? "--allow-local-files" : "",
   ]
