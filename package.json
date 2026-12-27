@@ -103,6 +103,7 @@
     "vite": "^8.4.6"
   },
   "resolutions": {
-    "@xmldom/xmldom": "0.9.12"
+    "@xmldom/xmldom": "0.9.12",
+    "**/readdir-glob/minimatch": "^11.0.8"
   }
 }
