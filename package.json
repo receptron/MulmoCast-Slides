@@ -104,6 +104,7 @@
   },
   "resolutions": {
     "@xmldom/xmldom": "0.9.12",
-    "**/readdir-glob/minimatch": "^11.0.8"
+    "**/readdir-glob/minimatch": "^11.0.8",
+    "**/@marp-team/marp-cli/puppeteer-core": "^26.0.0"
   }
 }
